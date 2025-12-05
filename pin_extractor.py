@@ -1,9 +1,9 @@
 def pin_extractor(poem):
 	secret_code = ''
 	lines = poem.split('\n')
-	for line in lines(): 
+	for line in lines: 
 		print(line)
-		words = lines.split
+		words = line.split()
 		print(words)
 
 
