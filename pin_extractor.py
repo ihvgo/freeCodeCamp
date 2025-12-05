@@ -1,2 +1,2 @@
-def pin_extractor():
-	pass
+def pin_extractor(poem):
+	secret_code = ''
