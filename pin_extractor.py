@@ -7,7 +7,7 @@ def pin_extractor(poem):
 		print(words)
 
 
-poem = """Stars and the moon # alteracao 2 fora da funcao
+poem = """Stars and the moon
 shine in the sky
 white and bright
 until the end of the night"""
