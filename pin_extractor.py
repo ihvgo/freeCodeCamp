@@ -4,7 +4,7 @@ def pin_extractor(poem):
 	for line_index, line in enumerate(lines): 
 		print(line_index, line)
 		words = line.split()
-		print(words)
+		print(words[line_index])
 
 
 poem = """Stars and the moon
